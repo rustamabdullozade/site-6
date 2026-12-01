@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Абдулло-Заде Рустам Рахматуллаевич</title>
+<meta name="description" content="Личный сайт Рустама Абдулло-Заде: жизненный путь, история футбольных команд и предприятий, семейные истории, контакты.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317204A'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23EDEFF3'%3EА%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Literata:opsz,wght@7..72,400;7..72,600;7..72,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #EDEFF3;
+    --card: #F8F9FB;
+    --ink: #17204A;
+    --muted: #55607F;
+    --line: #C5CBDA;
+    --accent: #9C2C3B;
+    --serif: "Literata", Georgia, "Times New Roman", serif;
+    --sans: "Golos Text", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Navigation */
+  .top { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; justify-content: space-between; align-items: baseline; }
+  .brand { font-family: var(--serif); font-weight: 600; text-decoration: none; }
+  .top nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  .top nav a { text-decoration: none; color: var(--muted); font-weight: 500; white-space: nowrap; }
+  .top nav a:hover { color: var(--accent); }
+
+  /* Hero */
+  .hero { padding: 4rem 0 4.5rem; }
+  .hero .wrap { display: grid; gap: 3rem; grid-template-columns: 1fr; align-items: start; }
+  .hero h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: clamp(2.6rem, 8vw, 5.4rem);
+    line-height: 1;
+    letter-spacing: -0.025em;
+    font-variation-settings: "opsz" 72;
+    overflow-wrap: anywhere;
+  }
+  .hero h1 span { display: block; }
+  .hero h1 .rest {
+    margin-top: 0.9rem;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 4vw, 2.3rem);
+    letter-spacing: -0.01em;
+    color: var(--accent);
+  }
+  .lead { max-width: 34rem; margin: 2rem 0 0; font-size: 1.25rem; line-height: 1.55; }
+
+  .record {
+    margin: 0;
+    padding: 1.5rem 1.5rem 0.5rem;
+    background: var(--card);
+    border: 1px solid var(--ink);
+    border-top-width: 6px;
+  }
+  .record div { padding: 0.9rem 0; border-top: 1px solid var(--line); }
+  .record div:first-child { border-top: 0; padding-top: 0; }
+  .record dt { margin: 0 0 0.15rem; color: var(--muted); font-size: 0.9rem; font-weight: 500; }
+  .record dd { margin: 0; font-weight: 500; }
+
+  /* Sections */
+  section { padding: 4rem 0; border-top: 1px solid var(--line); }
+  h2 {
+    margin: 0 0 2.25rem;
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  /* Timeline: the years are the structure */
+  .path { list-style: none; margin: 0; padding: 0; }
+  .path li {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+    padding: 1.5rem 0 1.75rem;
+    border-top: 1px solid var(--line);
+  }
+  .path li:first-child { border-top: 0; padding-top: 0; }
+  .year {
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: clamp(2rem, 6vw, 3.25rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .path li.now .year { color: var(--accent); }
+  .path p { margin: 0 0 0.75rem; max-width: 40rem; }
+  .path p:last-child { margin-bottom: 0; }
+  .path .note { color: var(--muted); }
+
+  /* Work in progress */
+  .topics { display: grid; gap: 0; grid-template-columns: 1fr; margin: 0; }
+  .topics div { padding: 1.5rem 0; border-top: 3px solid var(--ink); }
+  .topics dt { margin: 0 0 0.6rem; font-family: var(--serif); font-weight: 800; font-size: 1.5rem; letter-spacing: -0.01em; }
+  .topics dd { margin: 0 0 0.6rem; max-width: 26rem; }
+  .topics dd.state { color: var(--accent); font-weight: 600; font-size: 0.95rem; }
+  .after { margin: 2rem 0 0; max-width: 40rem; color: var(--muted); }
+
+  /* Contacts */
+  .mail { display: flex; flex-direction: column; gap: 0.6rem; margin: 0 0 2rem; padding: 0; list-style: none; }
+  .mail a {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(1.4rem, 4.5vw, 2rem);
+    overflow-wrap: anywhere;
+  }
+  .messengers { margin: 0; max-width: 40rem; }
+  .messengers strong { font-weight: 600; }
+
+  footer { padding: 2rem 0 3rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+
+  @media (min-width: 52rem) {
+    .hero { padding: 5.5rem 0 6rem; }
+    .hero .wrap { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 4rem; }
+    .record { margin-top: 0.75rem; }
+    .path li { grid-template-columns: 11rem 1fr; gap: 2rem; }
+    .topics { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+    .mail { flex-direction: row; flex-wrap: wrap; gap: 0.6rem 2.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Рустам Абдулло-Заде</a>
+    <nav aria-label="Разделы сайта">
+      <a href="#put">Жизненный путь</a>
+      <a href="#sobirayu">Что собираю</a>
+      <a href="#kontakty">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>
+          <span>Абдулло-Заде</span>
+          <span class="rest">Рустам Рахматуллаевич</span>
+        </h1>
+        <p class="lead">Больше пятидесяти лет работал в промышленности, от кладовщика до руководителя предприятий. Сейчас на пенсии: составляю историю футбольных команд и предприятий, изучаю семейные истории и технологии искусственного интеллекта.</p>
+      </div>
+
+      <dl class="record">
+        <div>
+          <dt>Родился</dt>
+          <dd>13 мая 1945 года в Ленинабаде, ныне город Худжанд, Таджикистан</dd>
+        </div>
+        <div>
+          <dt>Образование</dt>
+          <dd>Ташкентский институт текстильной и лёгкой промышленности, механический факультет, диплом 1974 года</dd>
+        </div>
+        <div>
+          <dt>Работа</dt>
+          <dd>Промышленные предприятия и коммерческие фирмы, 1969–2020</dd>
+        </div>
+        <div>
+          <dt>Увлечения</dt>
+          <dd>Футбол, история предприятий, семейные истории</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <section id="put" aria-labelledby="put-title">
+    <div class="wrap">
+      <h2 id="put-title">Жизненный путь</h2>
+      <ol class="path">
+        <li>
+          <span class="year">1945</span>
+          <div>
+            <p>Родился в Ленинабаде. Сейчас этот город называется Худжанд, Республика Таджикистан.</p>
+            <p>Учился в разных школах города: русские классы, в которых я занимался, по разным причинам расформировывали и набирали заново.</p>
+            <p class="note">Подробнее об учёбе расскажу в отдельной работе.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1963</span>
+          <div>
+            <p>Окончил школу и поступил в Государственный университет Таджикистана в Душанбе. После первого семестра попросил меня отчислить: по характеру меня больше увлекали технические науки, а не гуманитарные.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1964</span>
+          <div>
+            <p>В августе поступил на механический факультет Ташкентского института текстильной и лёгкой промышленности. С 1969 года учился заочно и в 1974 году окончил институт.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1969</span>
+          <div>
+            <p>В сентябре пришёл на Ленинабадский шёлковый комбинат. Прошёл путь от кладовщика до начальника цеха, председателя профсоюзного комитета и секретаря первичной партийной организации прядильного производства.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1974</span>
+          <div>
+            <p>После диплома перешёл инструктором в промышленный отдел Ленинабадского городского комитета партии. С тех пор и до 2020 года работал на руководящих должностях на промышленных предприятиях и в коммерческих фирмах.</p>
+            <p>Был одним из первых промышленных руководителей республики, которые взяли свои предприятия в аренду, а затем выкупили их в коллективную собственность.</p>
+          </div>
+        </li>
+        <li>
+          <span class="year">1990</span>
+          <div>
+            <p>Стал одним из учредителей и членом правления Всесоюзного общества арендаторов и предпринимателей СССР и Таджикистана.</p>
+          </div>
+        </li>
+        <li class="now">
+          <span class="year">2020</span>
+          <div>
+            <p>На пенсии. Продолжаю заниматься самообразованием и изучаю технологии искусственного интеллекта.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="sobirayu" aria-labelledby="sobirayu-title">
+    <div class="wrap">
+      <h2 id="sobirayu-title">Что собираю</h2>
+      <dl class="topics">
+        <div>
+          <dt>Футбол</dt>
+          <dd>Болею с детских лет. Составляю историю футбольных команд.</dd>
+          <dd class="state">Материалы готовятся</dd>
+        </div>
+        <div>
+          <dt>Предприятия</dt>
+          <dd>Историю хозяйствующих субъектов: предприятий, компаний и фирм, объектов агропромышленного комплекса, транспорта и других.</dd>
+          <dd class="state">Материалы готовятся</dd>
+        </div>
+        <div>
+          <dt>Семейные истории</dt>
+          <dd>Изучаю семейные истории.</dd>
+          <dd class="state">Материалы готовятся</dd>
+        </div>
+      </dl>
+      <p class="after">Первые материалы появятся на этом сайте по мере готовности.</p>
+    </div>
+  </section>
+
+  <section id="kontakty" aria-labelledby="kontakty-title">
+    <div class="wrap">
+      <h2 id="kontakty-title">Контакты</h2>
+      <ul class="mail">
+        <li><a href="mailto:abrura@yandex.ru">abrura@yandex.ru</a></li>
+        <li><a href="mailto:r-zoda@mail.ru">r-zoda@mail.ru</a></li>
+      </ul>
+      <p class="messengers">Мне также можно написать в <strong>Telegram</strong>, <strong>WhatsApp</strong> и мессенджер <strong>Макс</strong>. Ссылки для связи появятся здесь.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Абдулло-Заде Рустам Рахматуллаевич</div>
+</footer>
+
+</body>
+</html>
